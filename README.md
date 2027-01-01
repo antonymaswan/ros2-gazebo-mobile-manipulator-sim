@@ -4,7 +4,7 @@ ROS 2 | Gazebo | URDF / Xacro | Joint Effort Control
 
 A differential-drive mobile robot with a 2-DOF arm (4 actuated joints) built from scratch in URDF/Xacro and simulated in Gazebo with `ros_gz_bridge`.
 
-![Robot arm moving in Gazebo](https://github.com)
+![Robot arm moving in Gazebo](docs/images/gazebo_demo.gif)
 
 ## 1. System Architecture
 
@@ -29,7 +29,7 @@ flowchart LR
 
 Every link origin, collision mesh, and joint axis was verified visually against RViz2's TF frames before enabling physics plugins:
 
-![Robot in RViz](https://github.com)
+![Robot in RViz](docs/images/rviz_robot.png)
 
 ## 4. Quickstart
 
